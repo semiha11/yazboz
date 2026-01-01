@@ -138,5 +138,5 @@ Katkılarınızı memnuniyetle karşılıyoruz! Lütfen bir pull request gönder
 ---
 
 <p align="center">
-  Made with ❤️ by Semih Ağokmen
+  Made with ❤️ by Semiha Gökmen
 </p>
